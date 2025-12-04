@@ -1,0 +1,2 @@
+# ¿Qué es RoboticLabs?
+RoboticLabs es una implementación de un editor visual de programación por bloques diseñado para placas Arduino, basado en Google Blockly. Permite al usuario programar mediante bloques gráficos “drag and drop” y generar código para Arduino automáticamente.
