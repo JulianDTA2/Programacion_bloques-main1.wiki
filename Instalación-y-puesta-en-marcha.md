@@ -30,3 +30,7 @@ Si has generado el ejecutable vía PyInstaller (o la versión ya compilada), pue
 [GitHub](https://github.com/JulianDTA2/Programacion_bloques-main1.git)
 
 Nota: Asegúrate de tener la carpeta de Arduino IDE (por ejemplo arduino-1.8.19/) en la raíz del proyecto para que funcione correctamente.
+
+# Opción 3: Landing Page (ejecutable)
+
+Ingresar a la landing page de [AppM4rk](https://appm4rk.roboticminds.com.ec/) y descargar el ejecutable, esperar un momento hasta que se inicie en el navegador.
